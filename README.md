@@ -81,6 +81,6 @@ Feedback and bug reports are welcome through the repository's Issues section.
 
 ## Creator
 
-Designed and developed by Nicholas Charles Mathews (SomeoneGo-Dev).
+Designed and developed by SomeoneGo-Dev.
 
 [0]
